@@ -1,22 +1,23 @@
 {
     "error": {
-        "not_enough_money": "You don't have enough money...",
-        "invalid_type": "That is not a valid Id type...",
+        "not_enough_money": "Du har ikke nok penge...",
+        "invalid_type": "Det er ikke en gyldig ID-type...",
         "inventory_full": "Du har ikke nok plads i dit inventar...",
-        "card_not_issued": "Kortet kunne ikke udstedes. Du har fået dine penge tilbage..."
+        "card_not_issued": "Kortet kunne ikke udstedes. Du har fået dine penge tilbage...",
+        "invalid_job": "Det er ikke et gyldigt job..."
     },
     "success": {
-        "item_recieved": "You have received your ",
+        "item_recieved": "Du har modtaget: ",
         "new_job": "Tillykke med dit nye job som!"
     },
     "info": {
-        "cityhall": "Cityhall",
-        "open_cityhall": "[E] Open Cityhall",
-        "target_open_cityhall": "Open Cityhall",
-        "identity": "Identity",
-        "employment": "Employment",
-        "obtain_license_identity": "Obtain your licenses",
-        "select_job": "Select a new job",
-        "price": "Price: %s"
+        "cityhall": "Rådhus",
+        "open_cityhall": "[E] Åbn rådhuset",
+        "target_open_cityhall": "Åbn rådhuset",
+        "identity": "Identitet",
+        "employment": "Beskæftigelse",
+        "obtain_license_identity": "Få dine licenser",
+        "select_job": "Vælg et nyt job",
+        "price": "Pris: $%s"
     }
 }

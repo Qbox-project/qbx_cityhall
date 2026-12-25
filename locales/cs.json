@@ -1,9 +1,10 @@
 {
     "error": {
         "not_enough_money": "Nemáte dostatek peněz...",
-        "invalid_type": "That is not a valid Id type...",
+        "invalid_type": "To není platný typ průkazu...",
         "inventory_full": "Nemáte v inventáři dostatek místa...",
-        "card_not_issued": "Průkaz se nepodařilo vydat. Peníze vám byly vráceny..."
+        "card_not_issued": "Průkaz se nepodařilo vydat. Peníze vám byly vráceny...",
+        "invalid_job": "To není platné zaměstnání..."
     },
     "success": {
         "item_recieved": "Obdržel(a) jste svoji ",

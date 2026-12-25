@@ -3,7 +3,8 @@
         "not_enough_money": "Nie masz wystarczająco pieniędzy...",
         "invalid_type": "To nie jest poprawny typ dokumentu...",
         "inventory_full": "Nie masz wystarczająco miejsca w ekwipunku...",
-        "card_not_issued": "Nie udało się wydać dokumentu. Pieniądze zostały zwrócone..."
+        "card_not_issued": "Nie udało się wydać dokumentu. Pieniądze zostały zwrócone...",
+        "invalid_job": "To nie jest poprawna praca..."
     },
     "success": {
         "item_recieved": "Otrzymano ",
