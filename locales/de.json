@@ -3,7 +3,8 @@
         "not_enough_money": "Du hast nicht genug Geld...",
         "invalid_type": "Das ist kein gültiger Ausweis...",
         "inventory_full": "Du hast nicht genug Platz in deinem Inventar...",
-        "card_not_issued": "Der Ausweis konnte nicht ausgestellt werden. Du hast dein Geld zurückbekommen..."
+        "card_not_issued": "Der Ausweis konnte nicht ausgestellt werden. Du hast dein Geld zurückbekommen...",
+        "invalid_job": "Das ist kein gültiger Job..."
     },
     "success": {
         "item_recieved": "Du hast deinen Gegenstand erhalten: ",

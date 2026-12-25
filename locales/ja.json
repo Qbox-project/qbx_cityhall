@@ -3,7 +3,8 @@
         "not_enough_money": "お金が足りません...",
         "invalid_type": "無効なIDタイプです...",
         "inventory_full": "インベントリに空きがありません...",
-        "card_not_issued": "カードを発行できませんでした。お金は返金されました..."
+        "card_not_issued": "カードを発行できませんでした。お金は返金されました...",
+        "invalid_job": "無効な職業です..."
     },
     "success": {
         "item_recieved": "受け取りました：",

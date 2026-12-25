@@ -1,22 +1,23 @@
 {
     "error": {
-        "not_enough_money": "You don't have enough money...",
-        "invalid_type": "That is not a valid Id type...",
+        "not_enough_money": "Vous n'avez pas assez d'argent...",
+        "invalid_type": "Ce type de document n'est pas valide...",
         "inventory_full": "Vous n'avez pas assez de place dans votre inventaire...",
-        "card_not_issued": "La carte n'a pas pu être délivrée. Votre argent vous a été rendu..."
+        "card_not_issued": "La carte n'a pas pu être délivrée. Votre argent vous a été rendu...",
+        "invalid_job": "Ce métier n'est pas valide..."
     },
     "success": {
-        "item_recieved": "You have received your ",
+        "item_recieved": "Vous avez reçu : ",
         "new_job": "Bravo pour votre nouveau travail!"
     },
     "info": {
-        "cityhall": "Cityhall",
-        "open_cityhall": "[E] Open Cityhall",
-        "target_open_cityhall": "Open Cityhall",
-        "identity": "Identity",
-        "employment": "Employment",
-        "obtain_license_identity": "Obtain your licenses",
-        "select_job": "Select a new job",
-        "price": "Price: %s"
+        "cityhall": "Mairie",
+        "open_cityhall": "[E] Ouvrir la mairie",
+        "target_open_cityhall": "Ouvrir la mairie",
+        "identity": "Identité",
+        "employment": "Emploi",
+        "obtain_license_identity": "Obtenez vos permis et papiers",
+        "select_job": "Choisissez un nouveau métier",
+        "price": "Prix : $%s"
     }
 }

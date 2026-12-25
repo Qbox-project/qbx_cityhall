@@ -1,22 +1,23 @@
 {
     "error": {
-        "not_enough_money": "You don't have enough money...",
-        "invalid_type": "That is not a valid Id type...",
+        "not_enough_money": "Sul pole piisavalt raha...",
+        "invalid_type": "See pole kehtiv dokumendi liik...",
         "inventory_full": "Sul pole piisavalt ruumi...",
-        "card_not_issued": "Dokumenti ei saanud väljastada. Said oma raha tagasi..."
+        "card_not_issued": "Dokumenti ei saanud väljastada. Said oma raha tagasi...",
+        "invalid_job": "See pole kehtiv töökoht..."
     },
     "success": {
-        "item_recieved": "You have received your ",
+        "item_recieved": "Said kätte: ",
         "new_job": "Leidsid endale uue töökoha!"
     },
     "info": {
-        "cityhall": "Cityhall",
-        "open_cityhall": "[E] Open Cityhall",
-        "target_open_cityhall": "Open Cityhall",
-        "identity": "Identity",
-        "employment": "Employment",
-        "obtain_license_identity": "Obtain your licenses",
-        "select_job": "Select a new job",
-        "price": "Price: %s"
+        "cityhall": "Linnavalitsus",
+        "open_cityhall": "[E] Ava linnavalitsus",
+        "target_open_cityhall": "Ava linnavalitsus",
+        "identity": "Dokumendid",
+        "employment": "Töökohad",
+        "obtain_license_identity": "Hangi oma dokumendid ja load",
+        "select_job": "Vali uus töökoht",
+        "price": "Hind: $%s"
     }
 }

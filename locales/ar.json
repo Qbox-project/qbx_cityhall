@@ -1,22 +1,23 @@
 {
     "error": {
-        "not_enough_money": "You don't have enough money...",
-        "invalid_type": "That is not a valid Id type...",
+        "not_enough_money": "ليس لديك مال كافٍ...",
+        "invalid_type": "نوع البطاقة غير صالح...",
         "inventory_full": "لا توجد مساحة كافية في حقيبتك...",
-        "card_not_issued": "تعذر إصدار البطاقة. تمت إعادة أموالك إليك..."
+        "card_not_issued": "تعذر إصدار البطاقة. تمت إعادة أموالك إليك...",
+        "invalid_job": "هذه الوظيفة غير صالحة..."
     },
     "success": {
-        "item_recieved": "You have received your ",
+        "item_recieved": "لقد استلمت ",
         "new_job": "مبروك الوظيفة"
     },
     "info": {
         "cityhall": "ﻒﻴﻇﻮﺘﻟﺍ ﺰﻛﺮﻣ",
-        "open_cityhall": "[E] Open Cityhall",
-        "target_open_cityhall": "Open Cityhall",
-        "identity": "Identity",
-        "employment": "Employment",
-        "obtain_license_identity": "Obtain your licenses",
-        "select_job": "Select a new job",
-        "price": "Price: %s"
+        "open_cityhall": "[E] فتح مركز التوظيف",
+        "target_open_cityhall": "فتح مركز التوظيف",
+        "identity": "الهوية",
+        "employment": "التوظيف",
+        "obtain_license_identity": "احصل على رخصك",
+        "select_job": "اختر وظيفة جديدة",
+        "price": "السعر: $%s"
     }
 }
