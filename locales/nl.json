@@ -2,6 +2,8 @@
     "error": {
         "not_enough_money": "Je hebt niet genoeg geld...",
         "invalid_type": "Dat is geen geldig ID-type...",
+        "inventory_full": "Je hebt niet genoeg ruimte in je inventaris...",
+        "card_not_issued": "De kaart kon niet worden uitgegeven. Je hebt je geld teruggekregen...",
         "invalid_job": "Dat is geen geldige baan..."
     },
     "success": {

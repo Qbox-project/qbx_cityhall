@@ -1,7 +1,9 @@
 {
   "error": {
     "not_enough_money": "Yeterli paran yok...",
-    "invalid_type": "Bu geçerli bir kimlik türü değil..."
+    "invalid_type": "Bu geçerli bir kimlik türü değil...",
+    "inventory_full": "Envanterinde yeterli yer yok...",
+    "card_not_issued": "Kart verilemedi. Paran iade edildi..."
   },
   "success": {
     "item_recieved": "Eşyanı aldın ",
