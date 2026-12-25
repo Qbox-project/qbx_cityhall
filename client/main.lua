@@ -163,9 +163,9 @@ local function initBlips()
     for i = 1, #sharedConfig.cityhalls do
         local cityhall = sharedConfig.cityhalls[i]
 
-        if not cityhall.showBlip or not cityhall.blip then return end
-
-        blips[#blips + 1] = createBlip({blip = cityhall.blip, coords = cityhall.coords})
+        if cityhall.showBlip and cityhall.blip then
+            blips[#blips + 1] = createBlip({blip = cityhall.blip, coords = cityhall.coords})
+        end
     end
 end
 
