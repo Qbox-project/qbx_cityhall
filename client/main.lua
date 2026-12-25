@@ -1,7 +1,6 @@
 local config = require 'config.client'
 local sharedConfig = require 'config.shared'
 local inRangeCityhall = false
-local pedsSpawned = false
 local table_clone = table.clone
 local blips = {}
 
@@ -160,6 +159,7 @@ local function deleteBlips()
 end
 
 local function initBlips()
+    if #blips > 0 then return end
     for i = 1, #sharedConfig.cityhalls do
         local cityhall = sharedConfig.cityhalls[i]
 
@@ -170,11 +170,13 @@ local function initBlips()
 end
 
 local function spawnPeds()
-    if not config.peds or not next(config.peds) or pedsSpawned then return end
+    if not config.peds or not next(config.peds) then return end
     for i = 1, #config.peds do
         local current = config.peds[i]
         current.model = type(current.model) == 'string' and joaat(current.model) or current.model
         lib.requestModel(current.model, 5000)
+        -- another call may have spawned it while the model was loading
+        if current.pedHandle then goto continue end
         local ped = CreatePed(0, current.model, current.coords.x, current.coords.y, current.coords.z, current.coords.w, false, false)
         SetModelAsNoLongerNeeded(current.model)
         FreezeEntityPosition(ped, true)
@@ -197,7 +199,7 @@ local function spawnPeds()
         else
             local options = current.zoneOptions
             if options then
-                lib.zones.box({
+                current.zone = lib.zones.box({
                     name = 'cityhall',
                     coords = current.coords.xyz,
                     size = vec3(2, 2, 3),
@@ -220,17 +222,26 @@ local function spawnPeds()
                 })
             end
         end
+        ::continue::
     end
-    pedsSpawned = true
 end
 
 local function deletePeds()
-    if not config.peds or not next(config.peds) or not pedsSpawned then return end
+    if not config.peds or not next(config.peds) then return end
     for i = 1, #config.peds do
         local current = config.peds[i]
         if current.pedHandle then
             DeletePed(current.pedHandle)
+            current.pedHandle = nil
         end
+        if current.zone then
+            current.zone:remove()
+            current.zone = nil
+        end
+    end
+    if inRangeCityhall then
+        lib.hideTextUI()
+        inRangeCityhall = false
     end
 end
 
