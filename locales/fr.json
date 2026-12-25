@@ -1,7 +1,9 @@
 {
     "error": {
         "not_enough_money": "You don't have enough money...",
-        "invalid_type": "That is not a valid Id type..."
+        "invalid_type": "That is not a valid Id type...",
+        "inventory_full": "Vous n'avez pas assez de place dans votre inventaire...",
+        "card_not_issued": "La carte n'a pas pu être délivrée. Votre argent vous a été rendu..."
     },
     "success": {
         "item_recieved": "You have received your ",

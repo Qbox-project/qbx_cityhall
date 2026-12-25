@@ -2,6 +2,8 @@
     "error": {
         "not_enough_money": "You don't have enough money...",
         "invalid_type": "That is not a valid Id type...",
+        "inventory_full": "You don't have enough space in your inventory...",
+        "card_not_issued": "The card could not be issued. You got your money back...",
         "invalid_job": "That is not a valid job..."
     },
     "success": {

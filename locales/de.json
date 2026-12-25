@@ -1,7 +1,9 @@
 {
     "error": {
         "not_enough_money": "Du hast nicht genug Geld...",
-        "invalid_type": "Das ist kein gültiger Ausweis..."
+        "invalid_type": "Das ist kein gültiger Ausweis...",
+        "inventory_full": "Du hast nicht genug Platz in deinem Inventar...",
+        "card_not_issued": "Der Ausweis konnte nicht ausgestellt werden. Du hast dein Geld zurückbekommen..."
     },
     "success": {
         "item_recieved": "Du hast deinen Gegenstand erhalten: ",

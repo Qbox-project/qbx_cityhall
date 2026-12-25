@@ -1,7 +1,9 @@
 {
     "error": {
         "not_enough_money": "You don't have enough money...",
-        "invalid_type": "That is not a valid Id type..."
+        "invalid_type": "That is not a valid Id type...",
+        "inventory_full": "لا توجد مساحة كافية في حقيبتك...",
+        "card_not_issued": "تعذر إصدار البطاقة. تمت إعادة أموالك إليك..."
     },
     "success": {
         "item_recieved": "You have received your ",
